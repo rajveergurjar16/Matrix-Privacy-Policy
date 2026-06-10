@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c10">
+  <meta name="description" content="Privacy Policy explaining how the Matrix Discord bot processes data.">
+  <meta property="og:title" content="Matrix Privacy Policy">
+  <meta property="og:description" content="How the Matrix Discord bot collects, uses, stores, and protects data.">
+  <meta property="og:image" content="logo.png">
+  <title>Privacy Policy | Matrix</title>
+  <link rel="icon" href="mlogo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top"><img src="mlogo.png" alt=""><span>Matrix</span></a>
+      <div class="nav-links">
+        <a href="https://rajveergurjar16.github.io/Matrix-Terms-Of-Service/">Terms</a>
+        <a aria-current="page" href="#privacy">Privacy</a>
+        <a class="support" href="https://discord.gg/cEysndCFnt">Support</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-media" src="banner.gif" alt="Animated Matrix Discord Bot banner">
+      <div class="hero-content">
+        <p class="eyebrow">Matrix Discord Bot</p>
+        <h1>Privacy Policy</h1>
+        <p class="lede">This policy describes what information Matrix processes, why it is needed, how it is protected, and the choices available to users and server administrators.</p>
+        <div class="meta"><span>Effective: June 10, 2026</span><span>Last updated: June 10, 2026</span></div>
+      </div>
+    </section>
+
+    <div class="layout" id="privacy">
+      <aside class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#scope">Scope</a>
+        <a href="#collection">Data we process</a>
+        <a href="#usage">How data is used</a>
+        <a href="#message-content">Message content</a>
+        <a href="#storage">Storage and retention</a>
+        <a href="#sharing">Sharing</a>
+        <a href="#security">Security</a>
+        <a href="#choices">Your choices</a>
+        <a href="#children">Children</a>
+        <a href="#changes">Changes</a>
+        <a href="#contact">Contact</a>
+      </aside>
+
+      <article class="policy">
+        <div class="notice">Matrix does not sell personal information. It processes Discord data only to operate requested bot features, maintain security, and support server administration.</div>
+
+        <section id="scope">
+          <h2>1. Scope</h2>
+          <p>This Privacy Policy applies to the Matrix Discord bot and its associated support and operational services. Discord separately controls information collected through the Discord platform under the <a href="https://discord.com/privacy">Discord Privacy Policy</a>.</p>
+          <p>By inviting or using Matrix, you acknowledge the practices described here and in our <a href="https://rajveergurjar16.github.io/Matrix-Terms-Of-Service/">Terms of Service</a>.</p>
+        </section>
+
+        <section id="collection">
+          <h2>2. Information Matrix processes</h2>
+          <h3>Discord account and server data</h3>
+          <ul>
+            <li>User IDs, usernames, display names, avatars, roles, and relevant membership information.</li>
+            <li>Server IDs, server names, channel IDs, role IDs, permission states, and configuration settings.</li>
+            <li>Command names, command arguments, interaction IDs, timestamps, and execution results.</li>
+          </ul>
+
+          <h3>Feature data</h3>
+          <ul>
+            <li>Scrim settings, registrations, team names, mentioned teammates, captains, slots, reservations, drop selections, registration times, and slotlists.</li>
+            <li>Warnings, bans, timeouts, moderation reasons, automod settings, and audit or operational logs.</li>
+            <li>Ticket settings, sticky messages, autoresponders, welcome configurations, AFK statuses, voice-role settings, and custom embed configurations.</li>
+          </ul>
+
+          <h3>Technical data</h3>
+          <ul>
+            <li>Error details, stack traces, shard events, latency, process status, and limited diagnostic metadata.</li>
+            <li>Temporary Redis coordination data used for cooldowns, locks, high-speed registrations, and distributed processing.</li>
+          </ul>
+        </section>
+
+        <section id="usage">
+          <h2>3. How information is used</h2>
+          <p>Matrix uses information to:</p>
+          <ul>
+            <li>Respond to commands and interactions requested by users.</li>
+            <li>Manage esports registrations, validate teams, assign roles, generate slotlists, reserve slots, process bans, and coordinate drop locations.</li>
+            <li>Apply moderation, automod, ticket, sticky, welcome, logging, and utility configurations.</li>
+            <li>Prevent duplicate actions, abuse, spam, unauthorized access, and registration race conditions.</li>
+            <li>Diagnose errors, restore scheduled tasks after restarts, improve reliability, and protect the service.</li>
+            <li>Comply with Discord requirements, applicable law, and valid legal requests.</li>
+          </ul>
+        </section>
+
+        <section id="message-content">
+          <h2>4. Message content</h2>
+          <p>Matrix may temporarily read message content where necessary for prefix commands, esports registrations, team-name and mention validation, tagcheck, automod, autoresponders, AFK notices, tickets, sticky messages, and similar configured features.</p>
+          <p>Most ordinary messages are not stored. Content intentionally configured as a sticky message, autoresponder, embed, ticket setting, registration record, moderation reason, or other persistent feature may be stored until it is removed, replaced, expires, or is no longer operationally required.</p>
+        </section>
+
+        <section id="storage">
+          <h2>5. Storage and retention</h2>
+          <p>Persistent configuration and operational records are stored in MongoDB. Redis may hold short-lived coordination data such as locks, cooldowns, and active registration state. Discord itself stores messages, roles, channels, and webhook posts sent through its platform.</p>
+          <ul>
+            <li>Server configurations remain while needed to provide enabled features or until removed.</li>
+            <li>Scrim registration and slotlist data may be cleared before the next scheduled registration or through configured cleanup actions.</li>
+            <li>Temporary Redis records expire automatically according to their operational purpose.</li>
+            <li>Moderation and command logs may remain until an administrator removes them or a deletion request is processed.</li>
+            <li>Backups and security records may persist for a limited additional period before rotation.</li>
+          </ul>
+          <p>Removing Matrix from a server stops new processing there but does not guarantee immediate deletion of every existing record or Discord message.</p>
+        </section>
+
+        <section id="sharing">
+          <h2>6. When information is shared</h2>
+          <p>Matrix does not sell personal information. Information may be disclosed:</p>
+          <ul>
+            <li>To Discord, because Matrix operates through Discord's APIs and infrastructure.</li>
+            <li>To hosting, database, cache, and monitoring providers used to run Matrix.</li>
+            <li>To authorized server administrators through logs, moderation records, registrations, slotlists, and configured channels.</li>
+            <li>When required to comply with law, protect users, investigate abuse, or defend the rights and security of Matrix and others.</li>
+            <li>As part of a service transfer, reorganization, or change of operator, subject to appropriate safeguards.</li>
+          </ul>
+        </section>
+
+        <section id="security">
+          <h2>7. Security</h2>
+          <p>We use reasonable technical and organizational safeguards, including access controls, permission checks, environment-protected credentials, database controls, rate limits, and operational logging. No online service can guarantee absolute security.</p>
+          <p>Users should never submit passwords, authentication tokens, payment information, government identifiers, or other highly sensitive data through Matrix.</p>
+        </section>
+
+        <section id="choices">
+          <h2>8. Your choices and requests</h2>
+          <ul>
+            <li>Users may stop interacting with Matrix or leave a server that uses it.</li>
+            <li>Server administrators may disable features, remove stored configurations, delete bot-generated messages, or remove Matrix from their server.</li>
+            <li>You may request access, correction, or deletion of information associated with your Discord user ID or server ID.</li>
+          </ul>
+          <p>Requests should be submitted through the <a href="https://discord.gg/cEysndCFnt">official support server</a>. We may ask for reasonable verification of account ownership or server authority before acting. Some data may be retained where required for security, legal compliance, fraud prevention, or resolving disputes.</p>
+        </section>
+
+        <section id="children">
+          <h2>9. Children's privacy</h2>
+          <p>Matrix is not intended for anyone below Discord's minimum age requirement. We do not knowingly collect information from children who are not permitted to use Discord. Contact us if you believe such information has been processed.</p>
+        </section>
+
+        <section id="changes">
+          <h2>10. Changes to this policy</h2>
+          <p>We may update this policy when Matrix's features, infrastructure, legal obligations, or Discord requirements change. The date at the top will be updated when revisions take effect.</p>
+        </section>
+
+        <section id="contact">
+          <h2>11. Contact</h2>
+          <p>For privacy questions, security reports, or data requests, contact the Matrix team through the <a href="https://discord.gg/cEysndCFnt">official support server</a>. Include the relevant Discord user ID or server ID, but never send your password or token.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>Matrix Discord Bot</strong><br>Built and maintained by rexog.gg</div>
+      <img class="footer-mark" src="mlogo.png" alt="Matrix logo">
+    </div>
+  </footer>
+</body>
+</html>
